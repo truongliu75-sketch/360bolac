@@ -1,8 +1,8 @@
 {
-    "version":  "76.77",
-    "version_name":  "v76.77 3D Online",
+    "version":  "76.78",
+    "version_name":  "v76.78 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285731934,
-    "sha256":  "5a6626b2368e7f83c878ecc7d68c6660ca230a17ea6c443c42bdb2831ded1383",
-    "notes":  "Sua 13+ loi tu ra soat 22 che do: VFX 6 tuong, reset LB, bo Boss Nam Tim nham mode, trapDamage jilao 120, giu doi hinh bay APK, canh bao bay gai, bo muot khong soc ma vach, vach san bong da, preload co, pedestal khong de da, apkLayout.spawns, nut [Q] ghost va quest HUD."
+    "size":  285739341,
+    "sha256":  "3dd8b1e927c3b78cedc65f2907ee108f253f4a7c99a4e206a0a801abf0c0d8d6",
+    "notes":  "Thiet ke lai 100% chuan 10 anh APK goc: Vong Quay 886 (Nam Hong, Diem May Man, Bo Qua, 2 nut FREE/270, den duoi), Dao Tham Hiem (Shop Ruong Bac/Nam Tim, Trang Bi 4 o, Cay Thien Phu 9 nut), Thu Thap 5 tab (GLSL den-trang khi chua co, vien mau hiem, thanh tien do, so mini xanh la, loc Pet, khung phai chuan), Quy Toc Bo Lac (vip.lua the vang + tui qua 200%), 40 Khung Avatar kem hieu ung dong, va sua fonts.xs."
 }
