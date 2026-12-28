@@ -1,8 +1,8 @@
 {
-    "version":  "76.81",
-    "version_name":  "v76.81 3D Online",
+    "version":  "76.82",
+    "version_name":  "v76.82 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285745190,
-    "sha256":  "0f9fc5749c9d9882ce38135c0b927cd53a4b2016e01e803c5d14162d91635b9c",
-    "notes":  "v76.81: Loai bo toan bo UI tu ve hinh hoc trong Nhan Vat, Thong Thao, Shop Ruong, Trang Bi, Thien Phu va Dau Pet (dung 100% sprite/9-slice goc APK); sua icon cuon giay sai thanh Tinh The xanh duong item_world.png; thanh tien do vang \u0026 nut bong 9-slice trong Shop Ruong; lam lai Dau Pet 4 chi so (Tien Cong/Phong Thu/Linh Man/Vuong Gia), 5 chuong x 3 do kho, Treo May AFK, the Buff +20%, 8 ky nang that, va quai dich hoat anh xoay mat doi dien; them hieu ung nhan dan bong bong thoai trang bq_Dikuang.png + bieu cam hoat anh khi ha guc (Game.corpses); ho tro override atkIcon theo skin!"
+    "size":  285746759,
+    "sha256":  "579c7895bec94ac380102c8b37945430d097322e3cfb9a7711322ee53d222db2",
+    "notes":  "v76.82: Lam lai Trang Bi \u0026 Thien Phu giong 100% ban goc (live 3D hero tren glow, 4 o bong mo icon_di_1..4, cuon giay nguyen lieu icon_cailiao_1..4, icon_paixu, cay S-curve 9 nhanh world/icon_talent_1..18 + di_tietiao_3 khong hinh hoc); sua thanh tien trinh Thong Thao dung 9-slice jdt1/jdt2 tron dau; bat bo vet chem luoi liem nhieu mau yemanren_hetu_effect0 cho tat ca tuong 3D \u0026 quay tay; tang hien thi Rai Dinh dici_1..5 (1.42x); dam dat du frame luodi_songshuwuqi_ (10f) + dilie_ + yanwu_luodi_; set danh 2 lop shandianmingzhong_ + shandianbiaoji_; sua Combo dung Combo/d1/d2/d3 + combo.png + so vien den; them aura vang ghep/cong ky nang tren dau; dinh vi Ma Vuong \u0026 Nam Ba nhap nhay vong tron + khoang cach M!"
 }
