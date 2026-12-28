@@ -1,8 +1,8 @@
 {
-    "version":  "76.83",
-    "version_name":  "v76.83 3D Online",
+    "version":  "76.84",
+    "version_name":  "v76.84 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285746846,
-    "sha256":  "7ea973a6ec9b54ab5de8bd58de705a443e523afcb46d5fec5143999565eccc5b",
-    "notes":  "v76.83: Giam choi toan bo hieu ung anh sang: vong dinh vi Nam Ba / Ma Vuong diu mat (0.24 alpha, 0.44x), tia set xanh dien sac net thay vi loa trang (alpha blend + 0.72x cho ca Game.bolts va toan bo 8 diem shandianmingzhong_), aura vang ghep ky nang tren dau em diu va bo loi cat icon chu D!"
+    "size":  285746618,
+    "sha256":  "0364355b623bf6489d1158498451a630beac560bbe3868dd3009493906292843",
+    "notes":  "v76.84: Sua loi model3d.lua chan dong tac chan (kick/kick2/kick3/dash/whirlwind) tren ca 46/46 tuong \u0026 skin 3D; Phi Cuoc chay du 3 clip 3D kick-\u003ekick2-\u003ekick3; Song Trung Kich thuc thi du 2 nhip lao (cleek2+dash -\u003e cleek3+dash) va khong bi bo qua khi di cung Phi Cuoc; Quay Tay (Toan Phong Tram) kich hoat clip 3D whirlwind that; Khien Xung Kich giu nguyen dong tac dash; Vong Quay 886 chi quay bang Nam Quay (bo han Da Tha Thu), dung 50 bang phan thuong khac nhau (#1/50..#50/50) xoay vong du 24 pet that va dung khung sang xuanzhong.png goc!"
 }
