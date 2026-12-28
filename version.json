@@ -1,8 +1,8 @@
 {
-    "version":  "76.78",
-    "version_name":  "v76.78 3D Online",
+    "version":  "76.79",
+    "version_name":  "v76.79 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285739341,
-    "sha256":  "3dd8b1e927c3b78cedc65f2907ee108f253f4a7c99a4e206a0a801abf0c0d8d6",
-    "notes":  "Thiet ke lai 100% chuan 10 anh APK goc: Vong Quay 886 (Nam Hong, Diem May Man, Bo Qua, 2 nut FREE/270, den duoi), Dao Tham Hiem (Shop Ruong Bac/Nam Tim, Trang Bi 4 o, Cay Thien Phu 9 nut), Thu Thap 5 tab (GLSL den-trang khi chua co, vien mau hiem, thanh tien do, so mini xanh la, loc Pet, khung phai chuan), Quy Toc Bo Lac (vip.lua the vang + tui qua 200%), 40 Khung Avatar kem hieu ung dong, va sua fonts.xs."
+    "size":  285740639,
+    "sha256":  "a00007744b0c97d9bf2ee6dc1244f7d7a663e107f45fd9db7135977cd112baa9",
+    "notes":  "v76.79: Sua bo loc Pet Do/Cam/Tim/Xanh trong Thu Thap (upvalue bug), vien do hiem chuan cho toan bo 48 Ky Nang \u0026 Dau Chan, icon vuong mien xanh icon_sc.png kem sao bang trong Thu Thap, thay toan bo chu viet tat Gold/Vang/Da/TT bang icon APK that, sua am thanh \u0026 popup Vong Quay 886 (wheel_spin/wheel_decel/wheel_win/wheel_jackpot/slot_jackpot + rewardPopup), sua nhan Cuc Hiem \u0026 slot Pet trong, va tang hieu ung slow-motion cuoi tran (0.34x-\u003e0.10x, 2.4s)."
 }
