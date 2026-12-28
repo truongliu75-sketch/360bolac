@@ -1,8 +1,8 @@
 {
-    "version":  "76.80",
-    "version_name":  "v76.80 3D Online",
+    "version":  "76.81",
+    "version_name":  "v76.81 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285742358,
-    "sha256":  "71c9af54ac9bcea6805160798c2053ad85c91461a2bd4b8264081eec70d007da",
-    "notes":  "v76.80: Sua cot 4 skill \u0026 thu tu 14 tuong dung ban goc (heroselectconfig) + cat gon portrait bang setScissor + hieu ung slide luot ngang khi doi tuong; lam lai tab Thong Thao (thanh tien do bac ke tiep, 5 huy hieu, icon qua); nang cap Shop Ruong bang anh HD baoxiang1/baoxiang2 (257x207); xoa sach chu \u0027chuan APK\u0027; dong bo rewardPopup cho Ruong Bac \u0026 Truong Thanh; lam lai Dau Pet (het chong chu, o doi hinh sac net, 6 ky nang + VFX + SFX); giam choi combat, tang luc 14 chieu cuoi, va them SET + AM THANH + DAN HOI VAT LY khi bua trung da!"
+    "size":  285745190,
+    "sha256":  "0f9fc5749c9d9882ce38135c0b927cd53a4b2016e01e803c5d14162d91635b9c",
+    "notes":  "v76.81: Loai bo toan bo UI tu ve hinh hoc trong Nhan Vat, Thong Thao, Shop Ruong, Trang Bi, Thien Phu va Dau Pet (dung 100% sprite/9-slice goc APK); sua icon cuon giay sai thanh Tinh The xanh duong item_world.png; thanh tien do vang \u0026 nut bong 9-slice trong Shop Ruong; lam lai Dau Pet 4 chi so (Tien Cong/Phong Thu/Linh Man/Vuong Gia), 5 chuong x 3 do kho, Treo May AFK, the Buff +20%, 8 ky nang that, va quai dich hoat anh xoay mat doi dien; them hieu ung nhan dan bong bong thoai trang bq_Dikuang.png + bieu cam hoat anh khi ha guc (Game.corpses); ho tro override atkIcon theo skin!"
 }
