@@ -1,9 +1,8 @@
 {
     "version":  "76.77",
-    "label":  "v76.77 3D",
-    "tag":  "360",
-    "url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
+    "version_name":  "v76.77 3D Online",
+    "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
     "size":  285731934,
     "sha256":  "5a6626b2368e7f83c878ecc7d68c6660ca230a17ea6c443c42bdb2831ded1383",
-    "notes":  "Sua 13+ loi tu ra soat 22 che do: VFX hit/dash 6 tuong, reset Bang Xep Hang, xoa Boss Nam Tim nham mode (Bong Da/Solo/Blitz/Jilao), sua trapDamage jilao 12000-\u003e120, giu doi hinh bay APK, canh bao bay gai + giu khien hoi sinh, bo muot khong soc ma vach, vach san bong da, preload co dung duong dan, sap xep pedestal khong de da, dung apkLayout.spawns, dich nut [Q] ghost va quest HUD."
+    "notes":  "Sua 13+ loi tu ra soat 22 che do: VFX 6 tuong, reset LB, bo Boss Nam Tim nham mode, trapDamage jilao 120, giu doi hinh bay APK, canh bao bay gai, bo muot khong soc ma vach, vach san bong da, preload co, pedestal khong de da, apkLayout.spawns, nut [Q] ghost va quest HUD."
 }
