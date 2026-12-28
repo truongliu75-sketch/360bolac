@@ -1,8 +1,8 @@
 {
-    "version":  "76.84",
-    "version_name":  "v76.84 3D Online",
+    "version":  "76.85",
+    "version_name":  "v76.85 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285746618,
-    "sha256":  "0364355b623bf6489d1158498451a630beac560bbe3868dd3009493906292843",
-    "notes":  "v76.84: Sua loi model3d.lua chan dong tac chan (kick/kick2/kick3/dash/whirlwind) tren ca 46/46 tuong \u0026 skin 3D; Phi Cuoc chay du 3 clip 3D kick-\u003ekick2-\u003ekick3; Song Trung Kich thuc thi du 2 nhip lao (cleek2+dash -\u003e cleek3+dash) va khong bi bo qua khi di cung Phi Cuoc; Quay Tay (Toan Phong Tram) kich hoat clip 3D whirlwind that; Khien Xung Kich giu nguyen dong tac dash; Vong Quay 886 chi quay bang Nam Quay (bo han Da Tha Thu), dung 50 bang phan thuong khac nhau (#1/50..#50/50) xoay vong du 24 pet that va dung khung sang xuanzhong.png goc!"
+    "size":  286311713,
+    "sha256":  "d857a38a6ec2c25eae8e90ace8ad393fb5f8fe3e0695bd0de1e659737ac96ca6",
+    "notes":  "v76.85: Sua he thong leo rank co tru Sao \u0026 tru Cup that khi thua/hang bet (Tu Tho Dan I tro len thua tru -1 Sao \u0026 -18 Cup, tut bac that, giam diem bao ve ao); tach rieng mo hinh 3D that cho Vo Si Panda (skin_papaqi_horde, trich tu base.apk asset.jet) khong con trung Vo Tang (xanh); xoa sach skin trung (Ba Ba 886 trung card hero_01/mohua tim, Halloween Soc trung Chi Chi, Ma Ma Kha Quai Vat trung hero_151); sua loi am thanh thong bao tieu diet (First Blood, Double/Triple/Dominating/Godlike...) bang kenh announcer khuich dai 2.35x tanh + ha BGM \u0026 SFX kill khi phat!"
 }
