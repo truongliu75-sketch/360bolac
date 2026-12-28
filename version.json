@@ -1,8 +1,8 @@
 {
-    "version":  "76.82",
-    "version_name":  "v76.82 3D Online",
+    "version":  "76.83",
+    "version_name":  "v76.83 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  285746759,
-    "sha256":  "579c7895bec94ac380102c8b37945430d097322e3cfb9a7711322ee53d222db2",
-    "notes":  "v76.82: Lam lai Trang Bi \u0026 Thien Phu giong 100% ban goc (live 3D hero tren glow, 4 o bong mo icon_di_1..4, cuon giay nguyen lieu icon_cailiao_1..4, icon_paixu, cay S-curve 9 nhanh world/icon_talent_1..18 + di_tietiao_3 khong hinh hoc); sua thanh tien trinh Thong Thao dung 9-slice jdt1/jdt2 tron dau; bat bo vet chem luoi liem nhieu mau yemanren_hetu_effect0 cho tat ca tuong 3D \u0026 quay tay; tang hien thi Rai Dinh dici_1..5 (1.42x); dam dat du frame luodi_songshuwuqi_ (10f) + dilie_ + yanwu_luodi_; set danh 2 lop shandianmingzhong_ + shandianbiaoji_; sua Combo dung Combo/d1/d2/d3 + combo.png + so vien den; them aura vang ghep/cong ky nang tren dau; dinh vi Ma Vuong \u0026 Nam Ba nhap nhay vong tron + khoang cach M!"
+    "size":  285746846,
+    "sha256":  "7ea973a6ec9b54ab5de8bd58de705a443e523afcb46d5fec5143999565eccc5b",
+    "notes":  "v76.83: Giam choi toan bo hieu ung anh sang: vong dinh vi Nam Ba / Ma Vuong diu mat (0.24 alpha, 0.44x), tia set xanh dien sac net thay vi loa trang (alpha blend + 0.72x cho ca Game.bolts va toan bo 8 diem shandianmingzhong_), aura vang ghep ky nang tren dau em diu va bo loi cat icon chu D!"
 }
