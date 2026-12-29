@@ -1,8 +1,8 @@
 {
-    "version":  "76.91",
-    "version_name":  "v76.91 3D Online",
+    "version":  "76.92",
+    "version_name":  "v76.92 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291454244,
-    "sha256":  "631a27856c1e14c1bc1022063850196ebf2b8bf31c28fbdf6302bbfa99e787a4",
-    "notes":  "v76.91: (1) Tat ca ky nang bi dong/combo (quay_tay, ho_den, chem_gio, thuc tinh vu khi) chi kich hoat khi danh trung muc tieu that (#hitTargets \u003e 0); (2) Dong bo va sua triet de animation lon 360 do (dodge) khi bam B cho du 47/47 tuong + skin + Ma Vuong (fix 6 model 1-frame timi/wawali + 14 model thieu roll); (3) Hitbox \u0026 hitDelay khop 100% heroconfig.txt (76..160, tgtRad 12..31) \u0026 pha vung vu khi 3ds Max (0.56/0.52/0.55); (4) Them cum khoi bui tiep dat APK goc (g_c_001_ + yanwu_luodi_ + yanwu0 + smoke_001_) cho moi hanh dong/ky nang dam dat."
+    "size":  291454685,
+    "sha256":  "bd8c34247498941e7b92f23741cf5a92f24cc9067c9f0cbaf536ceefbd007304",
+    "notes":  "v76.92 (Dot 1 VFX APK goc): (1) Thay 4 vong ma phap ket hop (FireRing_, FireRing2_, IceRing_xuli/IceRing_/Ice_posui_, tuziheidong_/glow1_/hit_) bang sprite APK goc; (2) Thay dam doc muon Chi Chi bang resource_guankashenqi0:monster_dushe_duquan_ (30 frame); (3) Thay bao_lua bang FireRing_/FireRing2_; (4) Thay vong tron canh bao bay bang football_hetu0:redcircle.png (bo circle fill); (5) Them tia set noi dich tu effect:enhance/shandian0004..0013."
 }
