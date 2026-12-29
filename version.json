@@ -1,8 +1,8 @@
 {
-    "version":  "77.01",
-    "version_name":  "v77.01 3D Online",
+    "version":  "77.02",
+    "version_name":  "v77.02 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291381910,
-    "sha256":  "ddcc336245316540b5ab95b64b466dad2f174824a5536d945e15ebf35b1261af",
-    "notes":  "v77.01: Toi uu FPS \u0026 xoa do game giao tranh tren R36S (Mali-G31): thay toan bo love.graphics.stencil bang GLSL shader (vong tron skill + vien mau radar), frustum culling toan bo map, cache lookup FX/particleCfg khong tao rac GC, preload du 16 am thanh bay/boss/tran tranh giat SD, toi uu shader Model3D (hang so cos/sin, cache uniform, bo Z-prepass khi nhap nhay mo \u003c=0.35), va giam spam MQTT FX khi Relay."
+    "size":  291431190,
+    "sha256":  "2ea64bde05d698ff4342f0fb1f28c276ed554b44990f102673c81531c01f82b4",
+    "notes":  "v77.02: (1) Sua mob_boss.m3d (Rong Thanh Ngam) dung thang chuan truc Y; (2) Sua animation toan bo ky nang 47/47 tuong/skin (Phi Cuoc kick/kick3 full-body, Song Trung Kich cleek1/3 + dash that thay vi lon nguoc dodge, Anh Dung Nhat Duoc jump-\u003eattack3, Khien block1/3 + dash); (3) Giai ma du 135 phong Thanh Ngam that (11,276 vat the) tu MapData/CombinedEntity + nang cap map stop/treasure/killer/onedevil/ghost/duel bang blueprint APK that; (4) Sua vet chem daohen2.png do ruc cho Ma Vuong tat ca tuong, dao lai cap path_010/011 \u003c-\u003e path_012/013 bi nguoc, va can chuan khung frame vet chem cho tung nhom tuong."
 }
