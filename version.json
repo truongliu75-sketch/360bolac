@@ -1,8 +1,8 @@
 {
-    "version":  "76.93",
-    "version_name":  "v76.93 3D Online",
+    "version":  "76.94",
+    "version_name":  "v76.94 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291456083,
-    "sha256":  "28d526276914469a6cc848c9f4280fd23e8001fabe8fbbdcf7f5e5a523efe531",
-    "notes":  "v76.93 (Dot 2 VFX APK goc): (1) Nem ho tro Slot 4 \u0026 tu dong bay parabol bang sprite + bong goc APK (jitui, beer, shengshui, touzhixuebao); (2) Khien (khien_xung/da_quet/luot_bo) them hieu ung effect:dunpai/dunpai; (3) Luot/huc (luot_bo/song_kich) them 886_chongcijiasu_ va monster_niutou_chongci_; (4) Phan than (phan_than) them monster_huayao_yingfenshen_ tinted cyan; (5) Cau set (cau_set) them vong set effect:enhance/shandianhuan_; (6) Kenh toc do them mui ten resource_effect20:jiajiasutongdao.png; (7) Tach pha xuebao_012 cho nem_huyet_bao (9-11 no, 1-5 danh dau)."
+    "size":  291456360,
+    "sha256":  "8a78b0a3f9c379b787dd437a1169d8796cefa1b99bae4e3cc6a7b8ccf5cd7397",
+    "notes":  "v76.94 (Hoan tat giai ma 44/44 bexportjson Dot 1+2 tu base.apk): (1) shandianlian -\u003e resource_effect20:liantiao0001..0005; (2) dizhen -\u003e apk_fx:k_h011_01_00..09 (combo_tam_cuoc \u0026 anh_dung); (3) qianghuagongji -\u003e resource_effect20:yishang_00000..00007 (on-hit); (4) xishou (nam_cham) -\u003e apk_fx:collect01..15; (5) duyedan (thoi_doc) -\u003e monster_dushe_duqiu_00000..00007; (6) icering_ice -\u003e them glow_star.png; (7) zhiliaoguanghuan -\u003e EF_eye_fxl_ptc_0003_1 + EF_D_0007_1; (8) Fix kbTrail jitui.png -\u003e yanwu0 \u0026 bo tint toi xuebao_012 dong 13170."
 }
