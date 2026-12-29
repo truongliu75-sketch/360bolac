@@ -1,8 +1,8 @@
 {
-    "version":  "76.88",
-    "version_name":  "v76.88 3D Online",
+    "version":  "76.89",
+    "version_name":  "v76.89 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  292333814,
-    "sha256":  "b239f0d5c122d74871039b4dabac7f6c6a35ff07d5fab8ee6d8a8c5c8e9f1dca",
-    "notes":  "v76.88: Xoa nha an toan khoi Dau Hang (chuan APK). Nang cap nha an toan Nen Dem len kich thuoc lon HD (sc=1.32 tu fangzi_hetu0.png goc, ro net), bo tri 6 vat dung ben trong (ruong kho bau, thung, go, 2 be dao cu, lo nuong/phu van), va cham 3 tuong/dan chuan, mo nap trong suot khi vao nha. Them 30 mau ban do Dau Hang (ranked_maps_30.lua), moi map tai su dung asset APK that gom 4 vi tri dac biet."
+    "size":  292335406,
+    "sha256":  "dd565c4032f66fc0669e42b32760ab9eafef316b35162ce09f981cb904c783f2",
+    "notes":  "v76.89: Xuat truc tiep 55 so do THAT tu base.apk (config.skill.functionsummon.txt, luoi 64px chuan): 34 map Dau Hang (Dong/Bac/Vang/Kim Cuong/Long Tam/Man Vuong) + 11 phao dai/me cung goc (Canh A-E \u0026 Trung Hinh) ghep sat canh nhau thanh tuong da kin, phong bui, hem bay gai (0 nha an toan). Nen Dem them 2 cum dia hinh co quan APK that (bao vay ruong/can gat/gai) va don thoang san nha an toan (bo lo nuong giua nha) giong video goc."
 }
