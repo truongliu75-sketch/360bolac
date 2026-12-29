@@ -1,8 +1,8 @@
 {
-    "version":  "76.96",
-    "version_name":  "v76.96 3D Online",
+    "version":  "76.97",
+    "version_name":  "v76.97 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291377970,
-    "sha256":  "4f9ee34ba0297986ed2292679eddbc4be429e5ad473e5c6235f14966b6f586fd",
-    "notes":  "v76.96: (1) Doi banner COMBO sang ben phai (x=496, can mep 630/640); (2) Fix icon L2 chu Trung jufeng/leibao -\u003e xuanfengzhan.png / shandian.png; (3) Doi icon ult dong Dot 1 -\u003e Dot 2 -\u003e Dot 3 chuan heroskillconfig.txt cho ca 14 tuong (Po Po 01/02/03, 996 1/2, Ti Me 1/2, Mu Mu bianshen/maozhua, Nen Nen gutou/tiaopu, Bong Bong paopao/tanchu, Piu Piu songshu_2/3, La La beibeila1/2, Ba Ba chuanjiang/tanchu, Chi Chi babaqi_2/3); (4) Fix thoi gian hoi chieu chuan APK (Slot2=5s, Slot3/4/5=6s; Bo Bo/Lac Lac=3s, Ti Me/La La=3.5s, Co Co=4s); (5) Tang am luong + nen audio 11 file ks_*.ogg (mean -24dB -\u003e -15..-17dB) va duck BGM (0.06) + SFX thuong (0.35x) khi doc chien tich."
+    "size":  291378076,
+    "sha256":  "6fb61e7886014ebc1d6fe84fb7f769bd48e3a8fa49e9d19c1363763a7e0e9183",
+    "notes":  "v76.97: (1) An nut R2 \u0026 vo hieu hoa ult rieng cho Bo Bo (baba_sprint) chuan APK goc — Bo Bo chi co [A] Danh + [B] Chay/Nhay bo (giu R2 cho che do Li Xi); (2) Phong to dam may khoi bui tiep dat addSlamDustFx (g_c_001_ 1.55/1.25x, yanwu_luodi_ 1.68/1.36x, 6/4 cum smoke_001_/yanwu0 toa rong 1.48/1.22x) khop dung ti le APK goc."
 }
