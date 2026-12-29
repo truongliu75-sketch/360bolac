@@ -1,8 +1,8 @@
 {
-    "version":  "76.85",
-    "version_name":  "v76.85 3D Online",
+    "version":  "76.86",
+    "version_name":  "v76.86 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  286311713,
-    "sha256":  "d857a38a6ec2c25eae8e90ace8ad393fb5f8fe3e0695bd0de1e659737ac96ca6",
-    "notes":  "v76.85: Sua he thong leo rank co tru Sao \u0026 tru Cup that khi thua/hang bet (Tu Tho Dan I tro len thua tru -1 Sao \u0026 -18 Cup, tut bac that, giam diem bao ve ao); tach rieng mo hinh 3D that cho Vo Si Panda (skin_papaqi_horde, trich tu base.apk asset.jet) khong con trung Vo Tang (xanh); xoa sach skin trung (Ba Ba 886 trung card hero_01/mohua tim, Halloween Soc trung Chi Chi, Ma Ma Kha Quai Vat trung hero_151); sua loi am thanh thong bao tieu diet (First Blood, Double/Triple/Dominating/Godlike...) bang kenh announcer khuich dai 2.35x tanh + ha BGM \u0026 SFX kill khi phat!"
+    "size":  290654762,
+    "sha256":  "af0eee66f74d45cfe5ab573bc4082b204ee94d3448f3d6795c30aa2ec7350228",
+    "notes":  "v76.86: Trich lai 776 clip 3D bi dong bang (dodge, jump2, runb, throw, drink, whirlwind, walkb, kick3, fall3...) tren 68 file .m3d truc tiep tu .c3b goc base.apk (maxErr=0.00002), het dung do bind-pose khi bam B/B+A/chay lui; sua nham isWwl (id==2 -\u003e id==5) tra lai Toc Bien 450020 cho Lac Lac (WaWaLi) va Chay Nhanh +30%/-5.14s cho Ka Ka (996); sua dong bo mang dashAng (het gui goc 0) \u0026 them sync khi toggleSprint; doi B+A sang attack3 (lao thap ngang nguoi, peakZ=22.6px, cd=0.56s) dong bo vet chem luoi liem; them vong sang xanh ngoc (cyan) tren nut [B] khi lon/chay va nut [A] khi san sang B+A; go vet sang vang additive thua khi chay thuong!"
 }
