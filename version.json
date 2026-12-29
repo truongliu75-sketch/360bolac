@@ -1,8 +1,8 @@
 {
-    "version":  "76.98",
-    "version_name":  "v76.98 3D Online",
+    "version":  "76.99",
+    "version_name":  "v76.99 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291378383,
-    "sha256":  "9515d55f20ae27d9709e5b77f716c106496e8a81105afefce2a6d0e5d5e33489",
-    "notes":  "v76.98: Giai ma \u0026 nang cap day du combo hieu ung bi set danh goc APK (guaji_leidian -\u003e resource_pve10:leidian_pve_ tia set giang tu troi, shandianmingzhong_ X-ray dau lau set danh exactSeq+useOffset, shandianbiaoji_ tia dien giat quanh than, shandianlian_hit -\u003e shandianqiu_ qua cau set no, liantiao0001..0005 tia set noi) cho sam_set, trieu_hoi_bao_set, thunder_chain, bua dap da va Game.bolts."
+    "size":  291378994,
+    "sha256":  "b63eda30523940d77004c9b61146c39627bc0fd21c875e62a742f78ddbb8a592",
+    "notes":  "v76.99: (1) Dinh vi ngoai man hinh Ma Vuong/Boss/Top1 them khung kim loai bac mowang_1..5 + vong mau tron cat stencil mowang_hp01 (do)/mowang_hp02 (xanh) + mui ten mowang_zs01/02 chuan APK; (2) Ban dap dau chan pedal_1/2 (31850000) kich hoat ngay bay gai trong 260px + am thanh spike_switch + bui yanwu_luodi_ (tang toc 2.5s neu khong co bay, CD 3.5s); (3) Slow-motion cuoi tran 2 pha chuan BarbarQ: 0.0-1.1s slow-mo thuan 0.25x-\u003e0.12x + zoom 1.02 (khong che bang banner) -\u003e 1.1-2.6s hien piaodai/Chien Thang roi moi mo bang thong ke."
 }
