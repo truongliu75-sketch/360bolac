@@ -1,8 +1,8 @@
 {
-    "version":  "76.92",
-    "version_name":  "v76.92 3D Online",
+    "version":  "76.93",
+    "version_name":  "v76.93 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291454685,
-    "sha256":  "bd8c34247498941e7b92f23741cf5a92f24cc9067c9f0cbaf536ceefbd007304",
-    "notes":  "v76.92 (Dot 1 VFX APK goc): (1) Thay 4 vong ma phap ket hop (FireRing_, FireRing2_, IceRing_xuli/IceRing_/Ice_posui_, tuziheidong_/glow1_/hit_) bang sprite APK goc; (2) Thay dam doc muon Chi Chi bang resource_guankashenqi0:monster_dushe_duquan_ (30 frame); (3) Thay bao_lua bang FireRing_/FireRing2_; (4) Thay vong tron canh bao bay bang football_hetu0:redcircle.png (bo circle fill); (5) Them tia set noi dich tu effect:enhance/shandian0004..0013."
+    "size":  291456083,
+    "sha256":  "28d526276914469a6cc848c9f4280fd23e8001fabe8fbbdcf7f5e5a523efe531",
+    "notes":  "v76.93 (Dot 2 VFX APK goc): (1) Nem ho tro Slot 4 \u0026 tu dong bay parabol bang sprite + bong goc APK (jitui, beer, shengshui, touzhixuebao); (2) Khien (khien_xung/da_quet/luot_bo) them hieu ung effect:dunpai/dunpai; (3) Luot/huc (luot_bo/song_kich) them 886_chongcijiasu_ va monster_niutou_chongci_; (4) Phan than (phan_than) them monster_huayao_yingfenshen_ tinted cyan; (5) Cau set (cau_set) them vong set effect:enhance/shandianhuan_; (6) Kenh toc do them mui ten resource_effect20:jiajiasutongdao.png; (7) Tach pha xuebao_012 cho nem_huyet_bao (9-11 no, 1-5 danh dau)."
 }
