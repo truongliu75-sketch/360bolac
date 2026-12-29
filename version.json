@@ -1,8 +1,8 @@
 {
-    "version":  "76.97",
-    "version_name":  "v76.97 3D Online",
+    "version":  "76.98",
+    "version_name":  "v76.98 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291378076,
-    "sha256":  "6fb61e7886014ebc1d6fe84fb7f769bd48e3a8fa49e9d19c1363763a7e0e9183",
-    "notes":  "v76.97: (1) An nut R2 \u0026 vo hieu hoa ult rieng cho Bo Bo (baba_sprint) chuan APK goc — Bo Bo chi co [A] Danh + [B] Chay/Nhay bo (giu R2 cho che do Li Xi); (2) Phong to dam may khoi bui tiep dat addSlamDustFx (g_c_001_ 1.55/1.25x, yanwu_luodi_ 1.68/1.36x, 6/4 cum smoke_001_/yanwu0 toa rong 1.48/1.22x) khop dung ti le APK goc."
+    "size":  291378383,
+    "sha256":  "9515d55f20ae27d9709e5b77f716c106496e8a81105afefce2a6d0e5d5e33489",
+    "notes":  "v76.98: Giai ma \u0026 nang cap day du combo hieu ung bi set danh goc APK (guaji_leidian -\u003e resource_pve10:leidian_pve_ tia set giang tu troi, shandianmingzhong_ X-ray dau lau set danh exactSeq+useOffset, shandianbiaoji_ tia dien giat quanh than, shandianlian_hit -\u003e shandianqiu_ qua cau set no, liantiao0001..0005 tia set noi) cho sam_set, trieu_hoi_bao_set, thunder_chain, bua dap da va Game.bolts."
 }
