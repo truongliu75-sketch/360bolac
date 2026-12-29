@@ -1,8 +1,8 @@
 {
-    "version":  "76.87",
-    "version_name":  "v76.87 3D Online",
+    "version":  "76.88",
+    "version_name":  "v76.88 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  292326933,
-    "sha256":  "af831371faea029c3debb35662673026c27a1ae6dadd4982d549d7700d7b577b",
-    "notes":  "v76.87: Hoan tat va not 26/26 file skin .m3d con lai (bao gom skin_babaliu_dragon/erha, skin_luoluoge_liubei, skin_wawali_meimo/summer, skin_kakaban_*, skin_maonv_*, skin_papaqi_panda/horde, skin_babacai_jiche, skin_babaqi_halloween, skin_babatu_football, skin_guba_redhood) voi do chinh xac xuong runErr=0.0000! Dat 94/94 file .m3d SACH 100% (0 clip dodge/jump2/runb bi dong bang!)."
+    "size":  292333814,
+    "sha256":  "b239f0d5c122d74871039b4dabac7f6c6a35ff07d5fab8ee6d8a8c5c8e9f1dca",
+    "notes":  "v76.88: Xoa nha an toan khoi Dau Hang (chuan APK). Nang cap nha an toan Nen Dem len kich thuoc lon HD (sc=1.32 tu fangzi_hetu0.png goc, ro net), bo tri 6 vat dung ben trong (ruong kho bau, thung, go, 2 be dao cu, lo nuong/phu van), va cham 3 tuong/dan chuan, mo nap trong suot khi vao nha. Them 30 mau ban do Dau Hang (ranked_maps_30.lua), moi map tai su dung asset APK that gom 4 vi tri dac biet."
 }
