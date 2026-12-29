@@ -1,8 +1,8 @@
 {
-    "version":  "76.99",
-    "version_name":  "v76.99 3D Online",
+    "version":  "77.00",
+    "version_name":  "v77.00 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291378994,
-    "sha256":  "b63eda30523940d77004c9b61146c39627bc0fd21c875e62a742f78ddbb8a592",
-    "notes":  "v76.99: (1) Dinh vi ngoai man hinh Ma Vuong/Boss/Top1 them khung kim loai bac mowang_1..5 + vong mau tron cat stencil mowang_hp01 (do)/mowang_hp02 (xanh) + mui ten mowang_zs01/02 chuan APK; (2) Ban dap dau chan pedal_1/2 (31850000) kich hoat ngay bay gai trong 260px + am thanh spike_switch + bui yanwu_luodi_ (tang toc 2.5s neu khong co bay, CD 3.5s); (3) Slow-motion cuoi tran 2 pha chuan BarbarQ: 0.0-1.1s slow-mo thuan 0.25x-\u003e0.12x + zoom 1.02 (khong che bang banner) -\u003e 1.1-2.6s hien piaodai/Chien Thang roi moi mo bang thong ke."
+    "size":  291380128,
+    "sha256":  "489273f51b4de25eec013dc678eff8786af05c0412c39e60c95c6f2106852c79",
+    "notes":  "v77.00: Bo sung day du 6 dinh vi ngoai man hinh chuan apk_battle cho tat ca che do choi: (1) Nam Ba (purpleBosses) + vong mau mowang_hp01/khung mowang_5 (doi sang xiaoditu-xinnian trong che do Li Xi); (2) Bong Da (football + football-arrow); (3) Ruong chua mo (xiaoditu-baoxiang + arrow); (4) Nha an toan Nen Dem (xiaoditu-safe + arrow); (5) Cong qua ai PvE (xiaoditu-safe + arrow); (6) Dong doi dang guc (xiaoditu-friendsdie + CUU!)."
 }
