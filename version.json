@@ -1,8 +1,8 @@
 {
-    "version":  "76.90",
-    "version_name":  "v76.90 3D Online",
+    "version":  "76.91",
+    "version_name":  "v76.91 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291453275,
-    "sha256":  "322ec60ffb05af822dd5434acca6e54e6a68eee8b92b12c84d4f5e9a1d3d3b6e",
-    "notes":  "v76.90: Sua triet de 3 loi vet chem 3D: (1) Thay the hoan toan quad vang/xanh 996daoguang \u0026 vet chem 2D trung lap bang 28 mesh vet chem 3D C3B THAT tu base.apk (babaliu01/02, timi1/2, xiong1/2, wawali) + 5 texture goc (daohen.png, path_010..013.png); (2) Dong bo khung thoi gian 1:1 voi animation 3ds Max (attack1 0.55..0.80, attack2 0.49..0.66, attack3 0.53..0.72, spin khoa cung 0.267s khong lech, dao attack1/2 cho Lac Lac); (3) Bat Z-buffer lequal va khoa dung goc/scale voi nhan vat nen vet chem tu an sau lung tuong va chi hien truoc khi bo tu tren xuong."
+    "size":  291454244,
+    "sha256":  "631a27856c1e14c1bc1022063850196ebf2b8bf31c28fbdf6302bbfa99e787a4",
+    "notes":  "v76.91: (1) Tat ca ky nang bi dong/combo (quay_tay, ho_den, chem_gio, thuc tinh vu khi) chi kich hoat khi danh trung muc tieu that (#hitTargets \u003e 0); (2) Dong bo va sua triet de animation lon 360 do (dodge) khi bam B cho du 47/47 tuong + skin + Ma Vuong (fix 6 model 1-frame timi/wawali + 14 model thieu roll); (3) Hitbox \u0026 hitDelay khop 100% heroconfig.txt (76..160, tgtRad 12..31) \u0026 pha vung vu khi 3ds Max (0.56/0.52/0.55); (4) Them cum khoi bui tiep dat APK goc (g_c_001_ + yanwu_luodi_ + yanwu0 + smoke_001_) cho moi hanh dong/ky nang dam dat."
 }
