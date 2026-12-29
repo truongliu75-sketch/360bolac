@@ -1,8 +1,8 @@
 {
-    "version":  "76.86",
-    "version_name":  "v76.86 3D Online",
+    "version":  "76.87",
+    "version_name":  "v76.87 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  290654762,
-    "sha256":  "af0eee66f74d45cfe5ab573bc4082b204ee94d3448f3d6795c30aa2ec7350228",
-    "notes":  "v76.86: Trich lai 776 clip 3D bi dong bang (dodge, jump2, runb, throw, drink, whirlwind, walkb, kick3, fall3...) tren 68 file .m3d truc tiep tu .c3b goc base.apk (maxErr=0.00002), het dung do bind-pose khi bam B/B+A/chay lui; sua nham isWwl (id==2 -\u003e id==5) tra lai Toc Bien 450020 cho Lac Lac (WaWaLi) va Chay Nhanh +30%/-5.14s cho Ka Ka (996); sua dong bo mang dashAng (het gui goc 0) \u0026 them sync khi toggleSprint; doi B+A sang attack3 (lao thap ngang nguoi, peakZ=22.6px, cd=0.56s) dong bo vet chem luoi liem; them vong sang xanh ngoc (cyan) tren nut [B] khi lon/chay va nut [A] khi san sang B+A; go vet sang vang additive thua khi chay thuong!"
+    "size":  292326933,
+    "sha256":  "af831371faea029c3debb35662673026c27a1ae6dadd4982d549d7700d7b577b",
+    "notes":  "v76.87: Hoan tat va not 26/26 file skin .m3d con lai (bao gom skin_babaliu_dragon/erha, skin_luoluoge_liubei, skin_wawali_meimo/summer, skin_kakaban_*, skin_maonv_*, skin_papaqi_panda/horde, skin_babacai_jiche, skin_babaqi_halloween, skin_babatu_football, skin_guba_redhood) voi do chinh xac xuong runErr=0.0000! Dat 94/94 file .m3d SACH 100% (0 clip dodge/jump2/runb bi dong bang!)."
 }
