@@ -1,8 +1,8 @@
 {
-    "version":  "77.00",
+    "version":  "v77.01 3D Online",
     "version_name":  "v77.00 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291380128,
-    "sha256":  "489273f51b4de25eec013dc678eff8786af05c0412c39e60c95c6f2106852c79",
-    "notes":  "v77.00: Bo sung day du 6 dinh vi ngoai man hinh chuan apk_battle cho tat ca che do choi: (1) Nam Ba (purpleBosses) + vong mau mowang_hp01/khung mowang_5 (doi sang xiaoditu-xinnian trong che do Li Xi); (2) Bong Da (football + football-arrow); (3) Ruong chua mo (xiaoditu-baoxiang + arrow); (4) Nha an toan Nen Dem (xiaoditu-safe + arrow); (5) Cong qua ai PvE (xiaoditu-safe + arrow); (6) Dong doi dang guc (xiaoditu-friendsdie + CUU!)."
+    "size":  291381910,
+    "sha256":  "ddcc336245316540b5ab95b64b466dad2f174824a5536d945e15ebf35b1261af",
+    "notes":  "Toi uu FPS \u0026 xoa do game giao tranh tren R36S (Mali-G31): thay toan bo stencil bang GLSL shader (vong tron skill + vien mau radar), frustum culling toan map, cache lookup FX/particleCfg, preload du 16 am thanh bay/boss/tran, toi uu shader Model3D \u0026 giam spam MQTT FX khi Relay."
 }
