@@ -1,8 +1,8 @@
 {
-    "version":  "v77.01 3D Online",
-    "version_name":  "v77.00 3D Online",
+    "version":  "77.01",
+    "version_name":  "v77.01 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
     "size":  291381910,
     "sha256":  "ddcc336245316540b5ab95b64b466dad2f174824a5536d945e15ebf35b1261af",
-    "notes":  "Toi uu FPS \u0026 xoa do game giao tranh tren R36S (Mali-G31): thay toan bo stencil bang GLSL shader (vong tron skill + vien mau radar), frustum culling toan map, cache lookup FX/particleCfg, preload du 16 am thanh bay/boss/tran, toi uu shader Model3D \u0026 giam spam MQTT FX khi Relay."
+    "notes":  "v77.01: Toi uu FPS \u0026 xoa do game giao tranh tren R36S (Mali-G31): thay toan bo love.graphics.stencil bang GLSL shader (vong tron skill + vien mau radar), frustum culling toan bo map, cache lookup FX/particleCfg khong tao rac GC, preload du 16 am thanh bay/boss/tran tranh giat SD, toi uu shader Model3D (hang so cos/sin, cache uniform, bo Z-prepass khi nhap nhay mo \u003c=0.35), va giam spam MQTT FX khi Relay."
 }
