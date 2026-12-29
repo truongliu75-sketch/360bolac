@@ -1,8 +1,8 @@
 {
-    "version":  "76.94",
-    "version_name":  "v76.94 3D Online",
+    "version":  "76.95",
+    "version_name":  "v76.95 3D Online",
     "download_url":  "https://github.com/truongliu75-sketch/360bolac/releases/download/360/NenPrivateOffline.love",
-    "size":  291456360,
-    "sha256":  "8a78b0a3f9c379b787dd437a1169d8796cefa1b99bae4e3cc6a7b8ccf5cd7397",
-    "notes":  "v76.94 (Hoan tat giai ma 44/44 bexportjson Dot 1+2 tu base.apk): (1) shandianlian -\u003e resource_effect20:liantiao0001..0005; (2) dizhen -\u003e apk_fx:k_h011_01_00..09 (combo_tam_cuoc \u0026 anh_dung); (3) qianghuagongji -\u003e resource_effect20:yishang_00000..00007 (on-hit); (4) xishou (nam_cham) -\u003e apk_fx:collect01..15; (5) duyedan (thoi_doc) -\u003e monster_dushe_duqiu_00000..00007; (6) icering_ice -\u003e them glow_star.png; (7) zhiliaoguanghuan -\u003e EF_eye_fxl_ptc_0003_1 + EF_D_0007_1; (8) Fix kbTrail jitui.png -\u003e yanwu0 \u0026 bo tint toi xuebao_012 dong 13170."
+    "size":  291457312,
+    "sha256":  "1cba0238d53179602b63b03a9ecb0ee6cbdad460e6d2d6df1566d583de943a68",
+    "notes":  "v76.95 (Hoan tat ca 4 Dot VFX APK goc — 111/111 .bexportjson tu base.apk asset.jet): (Dot 1) 4 vong phep + dam doc monster_dushe_duquan_ + vong bay redcircle.png + tia set noi liantiao0001..0005; (Dot 2) Nem parabol Slot 4 (jitui/beer/shengshui/touzhixuebao), dunpai, 886_chongcijiasu_, niutou_chongci_, yingfenshen_, shandianhuan_, jiajiasutongdao, k_h011_01_ (dizhen), yishang_ (qianghuagongji), collect (xishou), duqiu (duyedan), ice_bingdong+glow_star, zhiliaoguanghuan (EF_eye_fxl+EF_D_0007), fix kbTrail jitui-\u003eyanwu0 \u0026 xuebao_012; (Dot 3) 14 tuong/skin/Ma Vuong: Po Po xiong_ vs xiong2_ + xiong_hit_, Luu Bi liubei_qinglong_, Ti Me timi_tuowei1/2_, Beibeila skin Bang bingqiu* \u0026 Ma Vuong huoyanqiu_juexing_+dilie_, Guguji zhadi_2/3_+360.png, Chi Chi shirenhua_+yezi+yanwu+tengman_, Mu Mu _RMB, Ka Ka Ban bone_gold, Sa Sa Thap paopao_fashi_caihong, Piu Piu songhua_bullet_hit_+glow, Ma Vuong tishi_hong/lan; (Dot 4) Kiem ke render \u0026 4 diem bat bien chien dau PASS."
 }
