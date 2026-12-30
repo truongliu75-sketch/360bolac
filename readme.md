@@ -1,6 +1,8 @@
 # 🎮 Hướng Dẫn Cài Đặt Game Nện (NenPrivateOffline)
 
 Hướng dẫn nhanh cách cài đặt game **Nện Private Offline** lên các dòng máy chơi game cầm tay hỗ trợ **PortMaster**.
+chỉ hỗ trợ Máy chơi game có portmaster ( không hỗ trợ android ,ios , máy tính vì đã có bản gốc)
+game này chỉ là dựng lại nhằm mục địch cá nhân - không thương mại
 
 ## Bước 1: Tải file game
 
